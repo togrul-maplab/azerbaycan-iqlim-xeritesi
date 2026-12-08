@@ -1,0 +1,1 @@
+window.OGIS_LAYER_MANIFEST = {"version":1,"generator":"qgis2web","mapFormat":"openlayers","projectTitle":"project","nextPermalink":2,"layers":[{"qgisId":"border_675dddcd_355f_4218_88c7_e9d82dc80aba","permalink":"001","dataHash":"sha256:0bc0f2ec46f8e75266d71ba2b08b7a62c8b1cf064aec5bc83e8f88468835873d","pbfHash":null,"pbfOptions":null,"outputKey":"QLMTPLR_0"}]};
